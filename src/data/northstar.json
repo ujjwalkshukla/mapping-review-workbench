@@ -1,0 +1,112 @@
+{
+  "id": "northstar",
+  "name": "Northstar",
+  "uploadLabel": "First upload",
+  "contextNote": "Currency: USD. Date format, annualization policy, and waiver convention are UNCONFIRMED. \"Life Election\" is the requested coverage; \"Current Life\" is the existing amount; \"Status\" is employment status.",
+  "columns": [
+    "Emp No",
+    "Name",
+    "DOB",
+    "Home State",
+    "Work State",
+    "ZIP",
+    "Base Pay",
+    "Pay Basis",
+    "Scheduled Hrs/Wk",
+    "Start Date",
+    "Status",
+    "Life Election",
+    "Current Life",
+    "Tobacco",
+    "Dependents"
+  ],
+  "rows": [
+    {
+      "rowIndex": 1,
+      "cells": {
+        "Emp No": "00127",
+        "Name": "Patel, Mira",
+        "DOB": "03/04/1988",
+        "Home State": "WA",
+        "Work State": "CA",
+        "ZIP": "98109",
+        "Base Pay": "32.50",
+        "Pay Basis": "Hourly",
+        "Scheduled Hrs/Wk": "30",
+        "Start Date": "01/02/2023",
+        "Status": "Active",
+        "Life Election": "2x salary",
+        "Current Life": "50000",
+        "Tobacco": "N",
+        "Dependents": "0"
+      }
+    },
+    {
+      "rowIndex": 2,
+      "cells": {
+        "Emp No": "00128",
+        "Name": "de la Cruz, Ana",
+        "DOB": "11/12/1990",
+        "Home State": "OR",
+        "Work State": "WA",
+        "ZIP": "97205",
+        "Base Pay": "72000",
+        "Pay Basis": "Annual",
+        "Scheduled Hrs/Wk": "40",
+        "Start Date": "06/07/2022",
+        "Status": "LOA",
+        "Life Election": "100000",
+        "Current Life": "50000",
+        "Tobacco": "",
+        "Dependents": "2"
+      }
+    },
+    {
+      "rowIndex": 3,
+      "cells": {
+        "Emp No": "00129",
+        "Name": "Lee, Jordan",
+        "DOB": "07/08/1985",
+        "Home State": "MA",
+        "Work State": "MA",
+        "ZIP": "02108",
+        "Base Pay": "1500",
+        "Pay Basis": "Weekly",
+        "Scheduled Hrs/Wk": "20",
+        "Start Date": "08/09/2024",
+        "Status": "Active",
+        "Life Election": "Waived",
+        "Current Life": "25000",
+        "Tobacco": "Former",
+        "Dependents": ""
+      }
+    }
+  ],
+  "suggestions": [
+    { "sourceColumn": "Emp No", "suggestedTarget": "employee_id", "confidence": 0.99 },
+    { "sourceColumn": "Name", "suggestedTarget": "first_name+last_name", "confidence": 0.97 },
+    { "sourceColumn": "DOB", "suggestedTarget": "date_of_birth", "confidence": 0.98 },
+    { "sourceColumn": "Home State", "suggestedTarget": "state", "confidence": 0.93 },
+    {
+      "sourceColumn": "Work State",
+      "suggestedTarget": "state",
+      "confidence": 0.96,
+      "wrongColumnNote": "WRONG: should be Home State"
+    },
+    { "sourceColumn": "ZIP", "suggestedTarget": "zip", "confidence": 0.99 },
+    {
+      "sourceColumn": "Base Pay",
+      "suggestedTarget": "annual_salary",
+      "confidence": 0.99,
+      "riskyRawSalary": true
+    },
+    { "sourceColumn": "Pay Basis", "suggestedTarget": "none", "confidence": 0.0 },
+    { "sourceColumn": "Scheduled Hrs/Wk", "suggestedTarget": "none", "confidence": 0.0 },
+    { "sourceColumn": "Start Date", "suggestedTarget": "hire_date", "confidence": 0.97 },
+    { "sourceColumn": "Status", "suggestedTarget": "employment_status", "confidence": 0.95 },
+    { "sourceColumn": "Life Election", "suggestedTarget": "coverage_amount", "confidence": 0.96 },
+    { "sourceColumn": "Current Life", "suggestedTarget": "none", "confidence": 0.0 },
+    { "sourceColumn": "Tobacco", "suggestedTarget": "smoker", "confidence": 0.94 },
+    { "sourceColumn": "Dependents", "suggestedTarget": "dependent_count", "confidence": 0.98 }
+  ]
+}
