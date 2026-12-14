@@ -1,0 +1,5 @@
+{
+  "git.autofetch": true,
+  "git.rebaseWhenSync": "rebase",
+  "git.confirmSync": false
+}
